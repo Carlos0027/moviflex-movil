@@ -1,0 +1,183 @@
+<resources>
+    <string name="app_name">Moviflexs</string>
+
+    <string name="main01">Moviflexs</string>
+    <string name="main02">  Bienvenido a nuestra aplicación. Aquí encontrarás toda la información que necesitas para empezar a usarla y disfrutar de sus funciones.</string>
+    <string name="main03">Seguir</string>
+    <string name="main04">img</string>
+
+
+
+
+    <string name="choose_role_title">¡Bienvenido!</string>
+    <string name="choose_role_subtitle">¿Cómo quieres usar la aplicación?</string>
+    <string name="choose_role_client_title">Soy Cliente</string>
+    <string name="choose_role_client_desc">Icono de cliente</string>
+    <string name="choose_role_client_info">Busca y reserva viajes compartidos de forma rápida y segura.</string>
+    <string name="choose_role_client_button">Registrarme como Cliente</string>
+    <string name="choose_role_driver_title">Soy Conductor</string>
+    <string name="choose_role_driver_desc">Icono de conductor</string>
+    <string name="choose_role_driver_info">Publica tus rutas disponibles y gana dinero por compartir tu viaje.</string>
+    <string name="choose_role_driver_button">Registrarme como Conductor</string>
+    <string name="choose_role_link_login">¿Ya tienes una cuenta? Inicia Sesión</string>
+
+
+
+
+        <string name="earnings_title">Ganancias e Historial</string>
+        <string name="earnings_label_weekly">ESTA SEMANA</string>
+        <string name="earnings_label_total">TOTAL</string>
+        <string name="earnings_history_title">Historial de Viajes (Popayán)</string>
+        <string name="button_close">Cerrar</string>
+        <string name="sample_weekly_earnings">$185.000</string>
+        <string name="sample_total_earnings">$2.430.000</string>
+        <string name="sample_trip_location_1">Viaje a C.C. Campanario</string>
+        <string name="sample_trip_time_1">Hoy, 10:30 AM</string>
+        <string name="sample_trip_cost_1">$12.000</string>
+        <string name="sample_trip_location_2">Viaje al Barrio La Esmeralda</string>
+        <string name="sample_trip_time_2">Ayer, 08:15 PM</string>
+        <string name="sample_trip_cost_2">$9.500</string>
+        <string name="sample_trip_location_3">Viaje a la Terminal de Transportes</string>
+        <string name="sample_trip_time_3">13 de noviembre, 2025</string>
+        <string name="sample_trip_cost_3">$15.000</string>
+
+
+
+
+    <string name="info_service_map_desc">Minimapa de la ubicación del vehículo del conductor</string>
+    <string name="info_service_contact_desc">Botón para contactar al conductor</string>
+    <string name="info_service_driver_name">Carlos Pérez</string>
+    <string name="info_service_driver_rating">4.9</string>
+    <string name="info_service_eta_message">El conductor llega en 5 minutos</string>
+    <string name="info_service_origin_label">ORIGEN:</string>
+    <string name="info_service_origin_value">Barrio El Cadillal</string>
+    <string name="info_service_dest_label">DESTINO:</string>
+    <string name="info_service_dest_value">C.C. Terra Plaza</string>
+    <string name="info_service_vehicle_label">VEHÍCULO</string>
+    <string name="info_service_vehicle_model">Nissan Versa - Gris</string>
+    <string name="info_service_vehicle_plate">Placa: P012345</string>
+    <string name="info_service_payment_label">PAGO</string>
+    <string name="info_service_payment_method">Efectivo</string>
+    <string name="info_service_payment_amount">$ 8.000</string>
+    <string name="info_service_cancel_button">Cancelar Viaje</string>
+
+
+
+
+        <string name="vehicle_info_title">Detalles del Vehículo</string>
+        <string name="vehicle_info_image_desc">Foto del vehículo</string>
+        <string name="vehicle_info_label_brand">MARCA</string>
+        <string name="vehicle_info_label_model">MODELO</string>
+        <string name="vehicle_info_label_year">AÑO</string>
+        <string name="vehicle_info_label_color">COLOR</string>
+        <string name="vehicle_info_label_plate">PLACA</string>
+        <string name="vehicle_info_value_brand">Nissan</string>
+        <string name="vehicle_info_value_model">Versa</string>
+        <string name="vehicle_info_value_year">2023</string>
+        <string name="vehicle_info_value_color">Gris Oxford</string>
+        <string name="vehicle_info_value_plate">P012345</string>
+        <string name="vehicle_info_button_close">Cerrar</string>
+
+
+
+    <string name="login_driver_logo_desc">Logo de MoviFlex</string>
+    <string name="login_driver_title">Iniciar Sesión</string>
+    <string name="login_driver_hint_email">Correo Electrónico</string>
+    <string name="login_driver_hint_password">Contraseña</string>
+    <string name="login_driver_button_login">Iniciar Sesión</string>
+    <string name="login_driver_link_register">¿No tienes una cuenta? Regístrate</string>
+
+
+
+
+        <string name="login_client_logo_desc">Logo de MoviFlex</string>
+        <string name="login_client_title">Iniciar Sesión</string>
+
+        <string name="login_client_hint_email">Correo Electrónico</string>
+        <string name="login_client_hint_password">Contraseña</string>
+
+        <string name="login_client_button_login">Iniciar Sesión</string>
+
+        <string name="login_client_link_register">¿No tienes una cuenta? Regístrate</string>
+
+
+
+
+
+    <string name="profile_client_image_desc">Foto de perfil del cliente</string>
+    <string name="profile_client_name">Nombre del Cliente</string>
+    <string name="profile_client_email">cliente.email@example.com</string>
+    <string name="profile_client_option_history">Historial de Viajes</string>
+    <string name="profile_client_option_payment">Métodos de Pago</string>
+    <string name="profile_client_option_services">Servicios</string>
+    <string name="profile_client_option_settings">Configuración</string>
+    <string name="profile_client_option_support">Soporte</string>
+    <string name="profile_client_button_logout">Cerrar Sesión</string>
+
+
+
+
+
+        <string name="profile_driver_image_desc">Foto de perfil del conductor</string>
+        <string name="profile_driver_name">Nombre del Conductor</string>
+        <string name="profile_driver_rating">4.9</string>
+
+        <string name="profile_driver_option_earnings">Ganancias e Historial</string>
+        <string name="profile_driver_option_vehicle_info">Información del Vehículo</string>
+        <string name="profile_driver_option_documents">Documentación</string>
+        <string name="profile_driver_option_settings">Ajustes de Cuenta</string>
+        <string name="profile_driver_option_support">Soporte</string>
+
+        <string name="profile_driver_switch_status">Disponible para Viajes</string>
+        <string name="profile_driver_button_logout">Cerrar Sesión</string>
+
+
+
+
+    <string name="register_client_title">Crear Cuenta</string>
+    <string name="register_client_hint_name">Nombre Completo</string>
+    <string name="register_client_hint_email">Correo Electrónico</string>
+    <string name="register_client_hint_password">Contraseña</string>
+    <string name="register_client_hint_confirm_password">Confirmar Contraseña</string>
+    <string name="register_client_button_register">Registrarse</string>
+    <string name="register_client_link_login">¿Ya tienes una cuenta? Inicia Sesión</string>
+
+
+
+
+        <string name="register_driver_title">Crear Cuenta de Conductor</string>
+
+        <string name="register_driver_hint_name">Nombre Completo</string>
+        <string name="register_driver_hint_email">Correo Electrónico</string>
+        <string name="register_driver_hint_password">Contraseña</string>
+        <string name="register_driver_hint_confirm_password">Confirmar Contraseña</string>
+
+        <string name="register_driver_button_register">Registrarse</string>
+
+        <string name="register_driver_link_login">¿Ya tienes una cuenta? Inicia Sesión</string>
+
+
+
+
+    <string name="services_client_desc_back">Regresar a Perfil</string>
+    <string name="services_client_title">Servicios Disponibles</string>
+    <string name="services_client_subtitle">Viajes publicados por conductores en Popayán</string>
+    <string name="services_client_desc_driver_photo">Foto del conductor</string>
+    <string name="services_client_origin_1">Origen: Barrio El Cadillal</string>
+    <string name="services_client_destination_1">Destino: C.C. Terra Plaza</string>
+    <string name="services_client_driver_name_1">Carlos Pérez</string>
+    <string name="services_client_departure_time_1">Sale a las 6:30 PM</string>
+    <string name="services_client_price_1">$ 8.000</string>
+    <string name="services_client_origin_2">Origen: Unicauca (Tulcán)</string>
+    <string name="services_client_destination_2">Destino: C.C. Campanario</string>
+    <string name="services_client_driver_name_2">Ana Velasco</string>
+    <string name="services_client_departure_time_2">Sale a las 7:00 PM</string>
+    <string name="services_client_price_2">$ 7.000</string>
+    <string name="services_client_origin_3">Origen: Hospital San José</string>
+    <string name="services_client_destination_3">Destino: Barrio La Paz</string>
+    <string name="services_client_driver_name_3">Luis Muñoz</string>
+    <string name="services_client_departure_time_3">Sale a las 8:00 PM</string>
+    <string name="services_client_price_3">$ 10.000</string>
+
+
+</resources>
